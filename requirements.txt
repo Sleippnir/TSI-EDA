@@ -1,0 +1,7 @@
+
+# JIRA EDA Analysis - Python Requirements
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
